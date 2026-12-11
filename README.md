@@ -2,7 +2,7 @@
 
 An enterprise-oriented AI assistant that combines document-grounded
 question answering, general-purpose LLM responses, employee HR
-workflows, and real-time voice interaction in one application.
+workflows, and real-time voice interaction in one application. 
 
 The assistant allows users to interact through text or voice, ask questions about uploaded documents, retrieve enterprise information, and perform employee-related operations.
 
