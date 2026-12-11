@@ -1,18 +1,16 @@
-# Unified Enterprise AI Assistant
+# Unified Enterprise AI Assistant – Enterprise AI Chatbot & Voice Assistant
 
 An enterprise-oriented AI assistant that combines document-grounded
 question answering, general-purpose LLM responses, employee HR
 workflows, and real-time voice interaction in one application.
+
+The assistant allows users to interact through text or voice, ask questions about uploaded documents, retrieve enterprise information, and perform employee-related operations.
 
 The system uses **FastAPI** for the backend and **Streamlit** for the
 user interface. It integrates **Gemini**, **LangChain**, **LangGraph**,
 **ChromaDB**, **Hugging Face embeddings**, and **Deepgram** speech
 services.
 
-> **Project status:** This README describes the implemented project
-> features and representative architecture. Review the setup values,
-> file paths, and implementation notes against your current repository
-> before publishing.
 
 ## Features
 
