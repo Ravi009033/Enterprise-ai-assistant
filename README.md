@@ -31,35 +31,7 @@ services.
 -   **Authentication and authorization:** Uses JWT-based authentication
     and role-aware access for employee and HR workflows.
 
-## Architecture
 
-``` mermaid
-flowchart TD
-    U[User] --> UI[Streamlit UI]
-    UI --> API[FastAPI Backend]
-
-    API --> AUTH[JWT Authentication]
-    API --> ROUTER[Query Router]
-
-    ROUTER --> RAG[RAG Pipeline]
-    ROUTER --> LLM[General LLM]
-    ROUTER --> HR[HR Tools]
-
-    RAG --> DOC[PDF Ingestion and Chunking]
-    DOC --> EMB[Hugging Face Embeddings]
-    EMB --> DB[(ChromaDB)]
-    DB --> RET[Relevant Context Retrieval]
-    RET --> GEM[Gemini LLM]
-
-    LLM --> GEM
-    HR --> SQL[(HR Database)]
-
-    UI <-->|WebSocket Audio| VOICE[Voice Service]
-    VOICE --> DGSTT[Deepgram Speech-to-Text]
-    DGSTT --> API
-    API --> DG TTS[Deepgram Text-to-Speech]
-    DG TTS --> UI
-```
 
 ## Technology Stack
 
